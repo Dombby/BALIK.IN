@@ -1,3 +1,12 @@
+import dompetImg from '../Assets/dompet.jpg';
+import helmImg from '../Assets/helm.jpg';
+import hpImg from '../Assets/hp.jpg';
+import ktmImg from '../Assets/ktm.jpg';
+import kunciImg from '../Assets/kunci.jpg';
+import payungKacamataImg from '../Assets/payung-kacamata.jpg';
+import tasImg from '../Assets/tas.jpg';
+import tumblerImg from '../Assets/tumbler.jpg';
+import earbudsImg from '../Assets/earbuds.jpeg';
 export const SEED_USERS = [
   {
     id: 'user-member',
@@ -64,7 +73,7 @@ export const SEED_ITEMS = [
     locationDetail: 'Meja pojok kantin Gedung B lantai 1',
     date: '2026-12-28',
     time: '12:30',
-    image: '/images/wallet_brown.jpg',
+    image: dompetImg,
     generalDesc:
       'Dompet kulit warna cokelat tua model lipat dua, jahitan pinggir sedikit aus di sudut kanan bawah.',
     secretPrompt: 'Sebutkan kartu utama, stiker, atau isi khusus di dalam dompet.',
@@ -91,7 +100,7 @@ export const SEED_ITEMS = [
     locationDetail: 'Dekat parkiran motor Fakultas Teknik',
     date: '2026-12-28',
     time: '14:15',
-    image: '/images/wallet_alt.svg',
+    image: dompetImg,
     generalDesc:
       'Ditemukan dompet kulit cokelat tua tergeletak di dekat tiang parkir. Kondisi utuh, isi diamankan di pos satpam.',
     secretPrompt: 'Sebutkan isi kartu identitas atau barang kecil di selipan dompet.',
@@ -118,7 +127,7 @@ export const SEED_ITEMS = [
     locationDetail: 'Bangku beton depan Gedung Elektro',
     date: '2026-12-29',
     time: '09:40',
-    image: '/images/keys_honda.jpg',
+    image: kunciImg,
     generalDesc:
       'Satu set kunci motor berwarna hitam lengkap dengan remote dan gantungan kayu berbentuk ikan.',
     secretPrompt: 'Sebutkan jumlah tombol remote dan tanda goresan atau nomor pada anak kunci.',
@@ -145,7 +154,7 @@ export const SEED_ITEMS = [
     locationDetail: 'Meja baca lantai 2 Perpustakaan Pusat',
     date: '2026-12-30',
     time: '10:05',
-    image: '/images/ktm_card.svg',
+    image: ktmImg,
     generalDesc:
       'Ditemukan 1 buah KTM mahasiswa ULM tertinggal di dekat stop kontak meja baca. Nama & NIM disamarkan demi privasi.',
     secretPrompt: 'Sebutkan nama lengkap, fakultas, dan 3 digit terakhir NIM.',
@@ -170,7 +179,7 @@ export const SEED_ITEMS = [
     locationDetail: 'Area meja food court lantai 2 dekat eskalator',
     date: '2026-12-27',
     time: '19:20',
-    image: '/images/earbuds_white.jpg',
+    image: earbudsImg,
     generalDesc:
       'TWS warna putih matte beserta charging case putih. Kemungkinan tertinggal di atas meja setelah makan malam.',
     secretPrompt: 'Sebutkan nama perangkat Bluetooth yang muncul saat dipairing atau tanda khusus di case.',
@@ -197,7 +206,7 @@ export const SEED_ITEMS = [
     locationDetail: 'Bangku kayu dekat jogging track sisi timur',
     date: '2026-12-26',
     time: '07:45',
-    image: '/images/tumbler_sage.jpg',
+    image: tumblerImg,
     generalDesc:
       'Botol minum stainless warna hijau sage matte tutup hitam model sedotan lipat. Kondisi bersih.',
     secretPrompt: 'Sebutkan warna karet bawah botol atau stiker/ukiran di bagian dasar.',
@@ -280,7 +289,7 @@ export const SEED_ITEMS = [
     locationDetail: 'Parkiran motor sisi barat dekat gerbang utama',
     date: '2026-12-30',
     time: '08:20',
-    image: '/images/helmet_white.jpg',
+    image: helmImg,
     generalDesc:
       'Helm half-face warna putih matte dengan kaca bening. Ditaruh di spion motor lalu hilang saat kembali.',
     secretPrompt: 'Sebutkan ukuran busa helm dan tanda khusus pada tali dagu.',
@@ -390,7 +399,7 @@ export const SEED_ITEMS = [
     locationDetail: 'Sandaran besi halte arah Bundaran Kayutangi',
     date: '2026-12-21',
     time: '17:20',
-    image: '/images/umbrella_navy.svg',
+    image: payungKacamataImg,
     generalDesc:
       'Payung lipat otomatis warna biru dongker (navy) dengan gagang hitam dan tombol tekan perak.',
     secretPrompt: 'Sebutkan kondisi rangka dalam atau pita pengikat payung.',
